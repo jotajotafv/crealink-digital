@@ -1,0 +1,1160 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Cursos Digitales Variados | CreaLink Digital</title>
+  <meta name="description" content="Cursos digitales variados para aprender desde casa. Consulta disponibilidad y precios por WhatsApp con CreaLink Digital." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --bg: #f6eeeb;
+      --bg-soft: #fff8f6;
+      --brown: #6f625d;
+      --brown-dark: #4d403b;
+      --rose: #e91e63;
+      --rose-soft: #ffe3ec;
+      --blue: #00b8d4;
+      --blue-soft: #e2faff;
+      --gold: #f4c542;
+      --white: #ffffff;
+      --text: #261f1d;
+      --muted: #766966;
+      --shadow: 0 18px 45px rgba(77, 64, 59, 0.18);
+      --radius: 26px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: "Montserrat", sans-serif;
+      background:
+        radial-gradient(circle at top left, rgba(0, 184, 212, 0.16), transparent 32%),
+        radial-gradient(circle at top right, rgba(233, 30, 99, 0.14), transparent 28%),
+        var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    .top-bar {
+      background: var(--brown-dark);
+      color: var(--white);
+      text-align: center;
+      padding: 10px 16px;
+      font-size: 13px;
+      font-weight: 600;
+    }
+
+    .header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(246, 238, 235, 0.88);
+      backdrop-filter: blur(16px);
+      border-bottom: 1px solid rgba(111, 98, 93, 0.14);
+    }
+
+    .nav {
+      max-width: 1180px;
+      margin: auto;
+      padding: 16px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 18px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 800;
+      color: var(--brown-dark);
+    }
+
+    .brand-mark {
+      width: 38px;
+      height: 38px;
+      border-radius: 50%;
+      display: grid;
+      place-items: center;
+      color: var(--white);
+      background: linear-gradient(135deg, var(--blue), var(--rose));
+      box-shadow: 0 10px 24px rgba(0, 184, 212, 0.22);
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 22px;
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--brown-dark);
+    }
+
+    .nav-links a:hover {
+      color: var(--blue);
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 9px;
+      border-radius: 999px;
+      padding: 14px 22px;
+      font-weight: 800;
+      font-size: 15px;
+      transition: 0.25s ease;
+      text-align: center;
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, var(--blue), #1e88e5);
+      color: var(--white);
+      box-shadow: 0 16px 32px rgba(0, 184, 212, 0.25);
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 20px 40px rgba(0, 184, 212, 0.35);
+    }
+
+    .btn-secondary {
+      background: var(--white);
+      color: var(--brown-dark);
+      border: 1px solid rgba(111, 98, 93, 0.18);
+    }
+
+    .btn-secondary:hover {
+      transform: translateY(-2px);
+      color: var(--blue);
+      border-color: rgba(0, 184, 212, 0.45);
+    }
+
+    .section {
+      max-width: 1180px;
+      margin: auto;
+      padding: 70px 20px;
+    }
+
+    .hero {
+      display: grid;
+      grid-template-columns: 1.03fr 0.97fr;
+      gap: 42px;
+      align-items: center;
+      padding-top: 54px;
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(255, 255, 255, 0.75);
+      border: 1px solid rgba(111, 98, 93, 0.16);
+      color: var(--brown-dark);
+      padding: 8px 13px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      margin-bottom: 18px;
+      box-shadow: 0 10px 28px rgba(77, 64, 59, 0.08);
+    }
+
+    .hero h1 {
+      font-family: "Playfair Display", serif;
+      font-size: clamp(42px, 6vw, 76px);
+      line-height: 0.95;
+      color: var(--brown-dark);
+      margin-bottom: 18px;
+      letter-spacing: -1.6px;
+    }
+
+    .hero h1 span {
+      color: var(--blue);
+    }
+
+    .hero-text {
+      color: var(--muted);
+      font-size: 17px;
+      max-width: 620px;
+      margin-bottom: 22px;
+    }
+
+    .quick-points {
+      display: grid;
+      gap: 10px;
+      margin: 24px 0;
+    }
+
+    .quick-point {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 700;
+      color: var(--brown-dark);
+    }
+
+    .check {
+      width: 24px;
+      height: 24px;
+      display: grid;
+      place-items: center;
+      background: var(--blue-soft);
+      color: var(--blue);
+      border-radius: 50%;
+      font-size: 13px;
+      flex: 0 0 auto;
+    }
+
+    .hero-actions {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-top: 28px;
+    }
+
+    .trust-mini {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 22px;
+      color: var(--muted);
+      font-size: 13px;
+      font-weight: 700;
+    }
+
+    .trust-mini span {
+      background: rgba(255, 255, 255, 0.7);
+      padding: 8px 12px;
+      border-radius: 999px;
+      border: 1px solid rgba(111, 98, 93, 0.12);
+    }
+
+    .preview-card {
+      background: rgba(255, 255, 255, 0.74);
+      border: 1px solid rgba(111, 98, 93, 0.12);
+      border-radius: var(--radius);
+      padding: 16px;
+      box-shadow: var(--shadow);
+      overflow: hidden;
+    }
+
+    .main-preview {
+      min-height: 520px;
+      border-radius: 22px;
+      background:
+        linear-gradient(145deg, rgba(77, 64, 59, 0.92), rgba(0, 184, 212, 0.70)),
+        url("assets/cursos-1.jpg");
+      background-size: cover;
+      background-position: center;
+      overflow: hidden;
+      display: grid;
+      place-items: center;
+      color: var(--white);
+    }
+
+    .screen-mockup {
+      width: min(420px, 90%);
+      background: rgba(255, 255, 255, 0.14);
+      border: 10px solid rgba(255, 255, 255, 0.75);
+      border-radius: 28px;
+      box-shadow: 0 25px 60px rgba(0, 0, 0, 0.28);
+      padding: 24px;
+      text-align: center;
+      backdrop-filter: blur(4px);
+    }
+
+    .screen-icon {
+      font-size: 54px;
+      margin-bottom: 14px;
+    }
+
+    .screen-title {
+      font-family: "Playfair Display", serif;
+      font-size: 36px;
+      line-height: 1.05;
+      margin-bottom: 12px;
+    }
+
+    .screen-copy {
+      font-size: 14px;
+      opacity: 0.9;
+    }
+
+    .mini-cards {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+      margin-top: 18px;
+    }
+
+    .mini-card {
+      background: rgba(255, 255, 255, 0.18);
+      border-radius: 16px;
+      padding: 14px;
+      font-size: 13px;
+      font-weight: 800;
+    }
+
+    .info-strip {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 14px;
+      margin-top: 22px;
+    }
+
+    .info-box {
+      background: var(--white);
+      border-radius: 18px;
+      padding: 16px;
+      text-align: center;
+      border: 1px solid rgba(111, 98, 93, 0.12);
+      box-shadow: 0 10px 24px rgba(77, 64, 59, 0.08);
+    }
+
+    .info-box strong {
+      display: block;
+      color: var(--brown-dark);
+      font-size: 20px;
+    }
+
+    .info-box small {
+      color: var(--muted);
+      font-weight: 600;
+      font-size: 12px;
+    }
+
+    .title-center {
+      text-align: center;
+      max-width: 820px;
+      margin: 0 auto 38px;
+    }
+
+    .title-center h2 {
+      font-family: "Playfair Display", serif;
+      font-size: clamp(34px, 5vw, 54px);
+      line-height: 1.05;
+      color: var(--brown-dark);
+      margin-bottom: 12px;
+    }
+
+    .title-center p {
+      color: var(--muted);
+      font-size: 16px;
+    }
+
+    .courses-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+    }
+
+    .course-card {
+      background: rgba(255,255,255,0.82);
+      border: 1px solid rgba(111,98,93,0.12);
+      border-radius: 24px;
+      padding: 24px;
+      box-shadow: 0 14px 32px rgba(77,64,59,0.1);
+      transition: 0.25s ease;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      min-height: 330px;
+    }
+
+    .course-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 18px 42px rgba(77,64,59,0.14);
+    }
+
+    .course-icon {
+      width: 58px;
+      height: 58px;
+      display: grid;
+      place-items: center;
+      background: var(--blue-soft);
+      color: var(--blue);
+      border-radius: 18px;
+      font-size: 27px;
+      margin-bottom: 14px;
+    }
+
+    .course-card h3 {
+      color: var(--brown-dark);
+      margin-bottom: 8px;
+      font-size: 21px;
+    }
+
+    .course-card p {
+      color: var(--muted);
+      font-size: 14px;
+      margin-bottom: 16px;
+    }
+
+    .course-card ul {
+      list-style: none;
+      display: grid;
+      gap: 8px;
+      margin-bottom: 18px;
+    }
+
+    .course-card li {
+      color: var(--muted);
+      font-size: 13px;
+      font-weight: 600;
+    }
+
+    .course-card li::before {
+      content: "✓ ";
+      color: var(--blue);
+      font-weight: 900;
+    }
+
+    .split {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 34px;
+      align-items: center;
+    }
+
+    .digital-block {
+      background: linear-gradient(135deg, var(--brown-dark), #087f96);
+      color: var(--white);
+      border-radius: var(--radius);
+      padding: 38px;
+      position: relative;
+      overflow: hidden;
+      box-shadow: var(--shadow);
+    }
+
+    .digital-block::after {
+      content: "ON";
+      position: absolute;
+      right: 24px;
+      bottom: -35px;
+      font-size: 155px;
+      font-weight: 900;
+      opacity: 0.08;
+    }
+
+    .digital-block h2 {
+      font-family: "Playfair Display", serif;
+      font-size: clamp(32px, 4vw, 50px);
+      line-height: 1.05;
+      margin-bottom: 16px;
+    }
+
+    .digital-block p {
+      color: rgba(255,255,255,0.84);
+      margin-bottom: 18px;
+    }
+
+    .list {
+      display: grid;
+      gap: 12px;
+      margin-top: 18px;
+    }
+
+    .list-item {
+      color: rgba(255,255,255,0.9);
+      font-weight: 600;
+    }
+
+    .included {
+      background: var(--bg-soft);
+      border-radius: var(--radius);
+      padding: 34px;
+      box-shadow: 0 14px 34px rgba(77,64,59,0.08);
+      border: 1px solid rgba(111,98,93,0.12);
+    }
+
+    .included h3 {
+      color: var(--brown-dark);
+      font-size: 28px;
+      margin-bottom: 18px;
+      font-family: "Playfair Display", serif;
+    }
+
+    .included ul {
+      list-style: none;
+      display: grid;
+      gap: 12px;
+    }
+
+    .included li {
+      color: var(--muted);
+      font-weight: 600;
+    }
+
+    .included li::before {
+      content: "✓ ";
+      color: var(--blue);
+      font-weight: 900;
+    }
+
+    .how {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 16px;
+      counter-reset: step;
+    }
+
+    .step {
+      background: var(--white);
+      border-radius: 24px;
+      padding: 24px;
+      border: 1px solid rgba(111,98,93,0.12);
+      box-shadow: 0 14px 32px rgba(77,64,59,0.09);
+    }
+
+    .step::before {
+      counter-increment: step;
+      content: "0" counter(step);
+      display: inline-grid;
+      place-items: center;
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      background: var(--brown-dark);
+      color: var(--white);
+      font-weight: 800;
+      margin-bottom: 14px;
+    }
+
+    .step h3 {
+      color: var(--brown-dark);
+      margin-bottom: 8px;
+      font-size: 18px;
+    }
+
+    .step p {
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .faq {
+      max-width: 900px;
+      margin: auto;
+      display: grid;
+      gap: 12px;
+    }
+
+    .faq-item {
+      background: var(--white);
+      border-radius: 18px;
+      overflow: hidden;
+      border: 1px solid rgba(111,98,93,0.12);
+      box-shadow: 0 10px 24px rgba(77,64,59,0.08);
+    }
+
+    .faq-question {
+      width: 100%;
+      padding: 20px;
+      background: transparent;
+      border: 0;
+      display: flex;
+      justify-content: space-between;
+      gap: 20px;
+      text-align: left;
+      font-family: inherit;
+      font-weight: 800;
+      color: var(--brown-dark);
+      cursor: pointer;
+      font-size: 16px;
+    }
+
+    .faq-answer {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.3s ease;
+    }
+
+    .faq-answer p {
+      padding: 0 20px 20px;
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .faq-item.open .faq-answer {
+      max-height: 240px;
+    }
+
+    .faq-item.open .faq-question span {
+      transform: rotate(45deg);
+    }
+
+    .final-cta {
+      margin: 40px 20px 90px;
+      background:
+        radial-gradient(circle at top left, rgba(233,30,99,0.20), transparent 30%),
+        linear-gradient(135deg, var(--brown-dark), #087f96);
+      color: var(--white);
+      border-radius: 34px;
+      padding: 54px 20px;
+      text-align: center;
+      box-shadow: var(--shadow);
+    }
+
+    .final-cta h2 {
+      font-family: "Playfair Display", serif;
+      font-size: clamp(34px, 5vw, 56px);
+      line-height: 1.05;
+      margin-bottom: 14px;
+    }
+
+    .final-cta p {
+      max-width: 680px;
+      margin: 0 auto 26px;
+      color: rgba(255,255,255,0.84);
+    }
+
+    .footer {
+      background: var(--brown-dark);
+      color: rgba(255,255,255,0.78);
+      text-align: center;
+      padding: 28px 20px;
+      font-size: 13px;
+    }
+
+    .whatsapp-float {
+      position: fixed;
+      right: 18px;
+      bottom: 18px;
+      z-index: 999;
+      width: 58px;
+      height: 58px;
+      border-radius: 50%;
+      display: grid;
+      place-items: center;
+      background: #25d366;
+      color: var(--white);
+      font-size: 28px;
+      box-shadow: 0 16px 32px rgba(37,211,102,0.32);
+      transition: 0.25s ease;
+    }
+
+    .whatsapp-float:hover {
+      transform: scale(1.06);
+    }
+
+    .sticky-mobile {
+      display: none;
+    }
+
+    @media (max-width: 980px) {
+      .hero,
+      .split {
+        grid-template-columns: 1fr;
+      }
+
+      .courses-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+
+      .how {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .nav-links {
+        display: none;
+      }
+    }
+
+    @media (max-width: 640px) {
+      .section {
+        padding: 48px 14px;
+      }
+
+      .hero h1 {
+        font-size: 43px;
+      }
+
+      .hero-actions {
+        display: grid;
+      }
+
+      .btn {
+        width: 100%;
+        padding: 15px 18px;
+      }
+
+      .preview-card {
+        padding: 10px;
+      }
+
+      .main-preview {
+        min-height: 430px;
+      }
+
+      .mini-cards {
+        grid-template-columns: 1fr;
+      }
+
+      .info-strip {
+        grid-template-columns: 1fr;
+      }
+
+      .courses-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .how {
+        grid-template-columns: 1fr;
+      }
+
+      .digital-block,
+      .included {
+        padding: 26px;
+      }
+
+      .final-cta {
+        margin-left: 14px;
+        margin-right: 14px;
+        margin-bottom: 110px;
+      }
+
+      .whatsapp-float {
+        display: none;
+      }
+
+      .sticky-mobile {
+        position: fixed;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        z-index: 999;
+        background: rgba(255,248,246,0.92);
+        backdrop-filter: blur(12px);
+        border-top: 1px solid rgba(111,98,93,0.14);
+        padding: 10px 12px;
+        display: block;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="top-bar">
+    📚 Cursos digitales variados · Aprende desde casa · Consulta directa por WhatsApp
+  </div>
+
+  <header class="header">
+    <nav class="nav">
+      <a href="../index.html" class="brand">
+        <span class="brand-mark">📚</span>
+        <span>CreaLink Digital</span>
+      </a>
+
+      <div class="nav-links">
+        <a href="#cursos">Cursos</a>
+        <a href="#incluye">Incluye</a>
+        <a href="#funciona">Cómo funciona</a>
+        <a href="#faq">Preguntas</a>
+        <a href="#pedido">Consultar</a>
+      </div>
+
+      <a class="btn btn-primary js-whatsapp" href="#" data-message="Hola, quiero información sobre los cursos digitales de CreaLink Digital">
+        WhatsApp
+      </a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="section hero" id="inicio">
+      <div>
+        <div class="badge">Cursos digitales para aprender a tu ritmo</div>
+
+        <h1>Cursos digitales <span>variados</span> para crecer y aprender</h1>
+
+        <p class="hero-text">
+          Encuentra cursos digitales de diferentes temas para aprender desde casa, mejorar tus habilidades, emprender o capacitarte de forma práctica.
+        </p>
+
+        <div class="quick-points">
+          <div class="quick-point">
+            <span class="check">✓</span>
+            Cursos variados según disponibilidad.
+          </div>
+          <div class="quick-point">
+            <span class="check">✓</span>
+            Consulta directa por WhatsApp.
+          </div>
+          <div class="quick-point">
+            <span class="check">✓</span>
+            Pago nacional, sin carrito internacional.
+          </div>
+        </div>
+
+        <div class="hero-actions">
+          <a class="btn btn-primary js-whatsapp" href="#" data-message="Hola, quiero ver la lista de cursos digitales disponibles. ¿Me puedes ayudar?">
+            Ver cursos por WhatsApp
+          </a>
+          <a class="btn btn-secondary" href="#cursos">
+            Ver categorías
+          </a>
+        </div>
+
+        <div class="trust-mini">
+          <span>📲 Atención directa</span>
+          <span>💻 Cursos digitales</span>
+          <span>⚡ Consulta rápida</span>
+        </div>
+      </div>
+
+      <div class="preview-card">
+        <div class="main-preview">
+          <div class="screen-mockup">
+            <div class="screen-icon">💻</div>
+            <div class="screen-title">Aprende desde casa</div>
+            <p class="screen-copy">
+              Cursos digitales prácticos para estudiar, emprender y mejorar tus habilidades.
+            </p>
+
+            <div class="mini-cards">
+              <div class="mini-card">Canva</div>
+              <div class="mini-card">Marketing</div>
+              <div class="mini-card">Más cursos</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="info-strip">
+          <div class="info-box">
+            <strong>100%</strong>
+            <small>Digital</small>
+          </div>
+          <div class="info-box">
+            <strong>WA</strong>
+            <small>Consulta directa</small>
+          </div>
+          <div class="info-box">
+            <strong>BO</strong>
+            <small>Pago nacional</small>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="cursos">
+      <div class="title-center">
+        <h2>Categorías de cursos disponibles</h2>
+        <p>
+          Como tenemos cursos variados, lo mejor es que el cliente consulte por WhatsApp para recibir la lista actualizada.
+        </p>
+      </div>
+
+      <div class="courses-grid">
+        <article class="course-card">
+          <div>
+            <div class="course-icon">🎨</div>
+            <h3>Diseño y Canva</h3>
+            <p>
+              Cursos para aprender a crear diseños, publicaciones, presentaciones, invitaciones y contenido visual.
+            </p>
+            <ul>
+              <li>Diseño para redes sociales</li>
+              <li>Uso de Canva</li>
+              <li>Plantillas y creatividad</li>
+            </ul>
+          </div>
+          <a class="btn btn-primary js-whatsapp" href="#" data-message="Hola, quiero información sobre cursos de Canva y diseño.">
+            Consultar este curso
+          </a>
+        </article>
+
+        <article class="course-card">
+          <div>
+            <div class="course-icon">📱</div>
+            <h3>Marketing digital</h3>
+            <p>
+              Aprende ideas básicas para promocionar productos, servicios o emprendimientos en internet.
+            </p>
+            <ul>
+              <li>Redes sociales</li>
+              <li>Contenido digital</li>
+              <li>Estrategias básicas</li>
+            </ul>
+          </div>
+          <a class="btn btn-primary js-whatsapp" href="#" data-message="Hola, quiero información sobre cursos de marketing digital.">
+            Consultar este curso
+          </a>
+        </article>
+
+        <article class="course-card">
+          <div>
+            <div class="course-icon">💼</div>
+            <h3>Emprendimiento</h3>
+            <p>
+              Cursos pensados para personas que quieren iniciar, mejorar o fortalecer un pequeño negocio.
+            </p>
+            <ul>
+              <li>Ventas</li>
+              <li>Ideas de negocio</li>
+              <li>Herramientas digitales</li>
+            </ul>
+          </div>
+          <a class="btn btn-primary js-whatsapp" href="#" data-message="Hola, quiero información sobre cursos de emprendimiento.">
+            Consultar este curso
+          </a>
+        </article>
+
+        <article class="course-card">
+          <div>
+            <div class="course-icon">🖥️</div>
+            <h3>Computación y tecnología</h3>
+            <p>
+              Cursos digitales para aprender herramientas tecnológicas útiles para estudio, trabajo o negocio.
+            </p>
+            <ul>
+              <li>Herramientas digitales</li>
+              <li>Uso de programas</li>
+              <li>Aprendizaje práctico</li>
+            </ul>
+          </div>
+          <a class="btn btn-primary js-whatsapp" href="#" data-message="Hola, quiero información sobre cursos de computación y tecnología.">
+            Consultar este curso
+          </a>
+        </article>
+
+        <article class="course-card">
+          <div>
+            <div class="course-icon">📚</div>
+            <h3>Cursos para estudiantes</h3>
+            <p>
+              Opciones de aprendizaje para reforzar conocimientos, trabajos, tareas o habilidades académicas.
+            </p>
+            <ul>
+              <li>Material digital</li>
+              <li>Apoyo de aprendizaje</li>
+              <li>Contenido práctico</li>
+            </ul>
+          </div>
+          <a class="btn btn-primary js-whatsapp" href="#" data-message="Hola, quiero información sobre cursos para estudiantes.">
+            Consultar este curso
+          </a>
+        </article>
+
+        <article class="course-card">
+          <div>
+            <div class="course-icon">✨</div>
+            <h3>Cursos variados</h3>
+            <p>
+              Si buscas un curso específico, escríbenos. Tenemos opciones variadas y podemos indicarte disponibilidad.
+            </p>
+            <ul>
+              <li>Consulta de catálogo</li>
+              <li>Cursos según disponibilidad</li>
+              <li>Atención personalizada</li>
+            </ul>
+          </div>
+          <a class="btn btn-primary js-whatsapp" href="#" data-message="Hola, quiero ver todos los cursos digitales variados disponibles.">
+            Ver catálogo
+          </a>
+        </article>
+      </div>
+    </section>
+
+    <section class="section split" id="incluye">
+      <div class="digital-block">
+        <h2>Aprende algo nuevo sin complicarte</h2>
+        <p>
+          Esta sección está pensada para que las personas puedan consultar fácilmente qué cursos están disponibles y recibir orientación directa por WhatsApp.
+        </p>
+
+        <div class="list">
+          <div class="list-item">✓ No necesitas comprar desde una tienda internacional.</div>
+          <div class="list-item">✓ La información se envía directamente por WhatsApp.</div>
+          <div class="list-item">✓ Puedes preguntar por precios, temas y disponibilidad.</div>
+          <div class="list-item">✓ Ideal para estudiantes, emprendedores y personas curiosas.</div>
+        </div>
+      </div>
+
+      <div class="included">
+        <h3>¿Qué puede incluir un curso?</h3>
+        <ul>
+          <li>Acceso digital o material descargable.</li>
+          <li>Videos, documentos o guías según el curso.</li>
+          <li>Explicaciones paso a paso.</li>
+          <li>Recursos prácticos.</li>
+          <li>Plantillas o ejemplos cuando corresponda.</li>
+          <li>Orientación por WhatsApp antes de comprar.</li>
+          <li>Pago nacional coordinado directamente.</li>
+          <li>Entrega digital según disponibilidad.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section" id="funciona">
+      <div class="title-center">
+        <h2>¿Cómo comprar o consultar?</h2>
+        <p>
+          Todo se maneja de forma simple por WhatsApp.
+        </p>
+      </div>
+
+      <div class="how">
+        <article class="step">
+          <h3>Nos escribes</h3>
+          <p>Nos dices qué curso o tema estás buscando.</p>
+        </article>
+
+        <article class="step">
+          <h3>Te enviamos opciones</h3>
+          <p>Recibes información sobre cursos disponibles, contenido y precio.</p>
+        </article>
+
+        <article class="step">
+          <h3>Coordinamos pago</h3>
+          <p>El pago se realiza de forma nacional, directamente por WhatsApp.</p>
+        </article>
+
+        <article class="step">
+          <h3>Recibes tu curso</h3>
+          <p>Te entregamos el acceso, enlace o material digital correspondiente.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="faq">
+      <div class="title-center">
+        <h2>Preguntas frecuentes</h2>
+        <p>
+          Resuelve tus dudas antes de consultar por un curso.
+        </p>
+      </div>
+
+      <div class="faq">
+        <div class="faq-item open">
+          <button class="faq-question">
+            ¿Qué cursos tienen disponibles?
+            <span>+</span>
+          </button>
+          <div class="faq-answer">
+            <p>
+              Tenemos cursos variados. Lo mejor es escribir por WhatsApp para recibir la lista actualizada según disponibilidad.
+            </p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question">
+            ¿Cómo recibo el curso?
+            <span>+</span>
+          </button>
+          <div class="faq-answer">
+            <p>
+              Dependiendo del curso, puedes recibir un enlace, archivo, acceso digital o material descargable.
+            </p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question">
+            ¿El pago es internacional?
+            <span>+</span>
+          </button>
+          <div class="faq-answer">
+            <p>
+              No. El pago se coordina de forma nacional por WhatsApp. No usamos carrito internacional ni pasarela extranjera.
+            </p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question">
+            ¿Puedo preguntar antes de comprar?
+            <span>+</span>
+          </button>
+          <div class="faq-answer">
+            <p>
+              Sí. Puedes pedir información, contenido del curso, precio y forma de entrega antes de decidir.
+            </p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question">
+            ¿Tienen cursos de muchos temas?
+            <span>+</span>
+          </button>
+          <div class="faq-answer">
+            <p>
+              Sí. La idea de esta sección es mostrar que hay cursos digitales variados y que puedes consultar por el tema que necesitas.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="final-cta" id="pedido">
+      <h2>¿Buscas un curso digital?</h2>
+      <p>
+        Escríbenos por WhatsApp y te enviaremos la lista de cursos disponibles, precios y forma de entrega.
+      </p>
+
+      <a class="btn btn-primary js-whatsapp" href="#" data-message="Hola, quiero ver el catálogo de cursos digitales disponibles.">
+        Ver catálogo por WhatsApp
+      </a>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <strong>CreaLink Digital © 2026</strong>
+    <br>
+    Páginas románticas, detalles digitales y cursos online.
+  </footer>
+
+  <a class="whatsapp-float js-whatsapp" href="#" data-message="Hola, quiero información sobre los cursos digitales" aria-label="Escribir por WhatsApp">
+    💬
+  </a>
+
+  <div class="sticky-mobile">
+    <a class="btn btn-primary js-whatsapp" href="#" data-message="Hola, quiero ver los cursos digitales disponibles">
+      Consultar cursos por WhatsApp
+    </a>
+  </div>
+
+  <script>
+    const whatsappNumber = "59175767341";
+
+    function buildWhatsAppLink(message) {
+      return `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(message)}`;
+    }
+
+    document.querySelectorAll(".js-whatsapp").forEach((button) => {
+      const message = button.getAttribute("data-message") || "Hola, quiero más información sobre CreaLink Digital";
+      button.href = buildWhatsAppLink(message);
+      button.target = "_blank";
+      button.rel = "noopener noreferrer";
+    });
+
+    document.querySelectorAll(".faq-question").forEach((question) => {
+      question.addEventListener("click", () => {
+        const item = question.closest(".faq-item");
+        item.classList.toggle("open");
+      });
+    });
+  </script>
+</body>
+</html>

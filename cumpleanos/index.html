@@ -1,0 +1,1116 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Cumpleaños Personalizado | CreaLink Digital</title>
+  <meta name="description" content="Página digital personalizada para cumpleaños con fotos, frases, música, dedicatorias y detalles especiales. Pedido directo por WhatsApp en Bolivia." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --bg: #f6eeeb;
+      --bg-soft: #fff8f6;
+      --brown: #6f625d;
+      --brown-dark: #4d403b;
+      --rose: #e91e63;
+      --rose-soft: #ffe3ec;
+      --red: #c2183c;
+      --gold: #f4c542;
+      --white: #ffffff;
+      --text: #261f1d;
+      --muted: #766966;
+      --shadow: 0 18px 45px rgba(77, 64, 59, 0.18);
+      --radius: 26px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: "Montserrat", sans-serif;
+      background:
+        radial-gradient(circle at top left, rgba(233, 30, 99, 0.16), transparent 32%),
+        radial-gradient(circle at top right, rgba(244, 197, 66, 0.18), transparent 28%),
+        var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    .top-bar {
+      background: var(--brown-dark);
+      color: var(--white);
+      text-align: center;
+      padding: 10px 16px;
+      font-size: 13px;
+      font-weight: 600;
+    }
+
+    .header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(246, 238, 235, 0.88);
+      backdrop-filter: blur(16px);
+      border-bottom: 1px solid rgba(111, 98, 93, 0.14);
+    }
+
+    .nav {
+      max-width: 1180px;
+      margin: auto;
+      padding: 16px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 18px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 800;
+      color: var(--brown-dark);
+    }
+
+    .brand-mark {
+      width: 38px;
+      height: 38px;
+      border-radius: 50%;
+      display: grid;
+      place-items: center;
+      color: var(--white);
+      background: linear-gradient(135deg, var(--rose), var(--brown-dark));
+      box-shadow: 0 10px 24px rgba(233, 30, 99, 0.22);
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 22px;
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--brown-dark);
+    }
+
+    .nav-links a:hover {
+      color: var(--rose);
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 9px;
+      border-radius: 999px;
+      padding: 14px 22px;
+      font-weight: 800;
+      font-size: 15px;
+      transition: 0.25s ease;
+      text-align: center;
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, var(--rose), var(--red));
+      color: var(--white);
+      box-shadow: 0 16px 32px rgba(233, 30, 99, 0.28);
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 20px 40px rgba(233, 30, 99, 0.36);
+    }
+
+    .btn-secondary {
+      background: var(--white);
+      color: var(--brown-dark);
+      border: 1px solid rgba(111, 98, 93, 0.18);
+    }
+
+    .btn-secondary:hover {
+      transform: translateY(-2px);
+      color: var(--rose);
+      border-color: rgba(233, 30, 99, 0.45);
+    }
+
+    .section {
+      max-width: 1180px;
+      margin: auto;
+      padding: 70px 20px;
+    }
+
+    .hero {
+      display: grid;
+      grid-template-columns: 1.03fr 0.97fr;
+      gap: 42px;
+      align-items: center;
+      padding-top: 54px;
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(255, 255, 255, 0.75);
+      border: 1px solid rgba(111, 98, 93, 0.16);
+      color: var(--brown-dark);
+      padding: 8px 13px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      margin-bottom: 18px;
+      box-shadow: 0 10px 28px rgba(77, 64, 59, 0.08);
+    }
+
+    .hero h1 {
+      font-family: "Playfair Display", serif;
+      font-size: clamp(42px, 6vw, 76px);
+      line-height: 0.95;
+      color: var(--brown-dark);
+      margin-bottom: 18px;
+      letter-spacing: -1.6px;
+    }
+
+    .hero h1 span {
+      color: var(--rose);
+    }
+
+    .hero-text {
+      color: var(--muted);
+      font-size: 17px;
+      max-width: 620px;
+      margin-bottom: 22px;
+    }
+
+    .quick-points {
+      display: grid;
+      gap: 10px;
+      margin: 24px 0;
+    }
+
+    .quick-point {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 700;
+      color: var(--brown-dark);
+    }
+
+    .check {
+      width: 24px;
+      height: 24px;
+      display: grid;
+      place-items: center;
+      background: var(--rose-soft);
+      color: var(--rose);
+      border-radius: 50%;
+      font-size: 13px;
+      flex: 0 0 auto;
+    }
+
+    .hero-actions {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-top: 28px;
+    }
+
+    .trust-mini {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 22px;
+      color: var(--muted);
+      font-size: 13px;
+      font-weight: 700;
+    }
+
+    .trust-mini span {
+      background: rgba(255, 255, 255, 0.7);
+      padding: 8px 12px;
+      border-radius: 999px;
+      border: 1px solid rgba(111, 98, 93, 0.12);
+    }
+
+    .product-card {
+      background: rgba(255, 255, 255, 0.74);
+      border: 1px solid rgba(111, 98, 93, 0.12);
+      border-radius: var(--radius);
+      padding: 16px;
+      box-shadow: var(--shadow);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .main-preview {
+      min-height: 520px;
+      border-radius: 22px;
+      background:
+        linear-gradient(145deg, rgba(77, 64, 59, 0.92), rgba(244, 197, 66, 0.62)),
+        url("assets/cumpleanos-1.jpg");
+      background-size: cover;
+      background-position: center;
+      overflow: hidden;
+      display: grid;
+      place-items: center;
+      color: var(--white);
+    }
+
+    .phone-mockup {
+      width: min(270px, 78%);
+      min-height: 445px;
+      border-radius: 38px;
+      background:
+        linear-gradient(180deg, rgba(255,255,255,0.18), rgba(255,255,255,0.06)),
+        linear-gradient(135deg, #251916, #8f254a);
+      border: 10px solid rgba(255,255,255,0.74);
+      box-shadow: 0 25px 60px rgba(0,0,0,0.28);
+      padding: 28px 18px;
+      text-align: center;
+      position: relative;
+    }
+
+    .phone-mockup::before {
+      content: "";
+      width: 80px;
+      height: 6px;
+      background: rgba(255,255,255,0.55);
+      border-radius: 999px;
+      position: absolute;
+      top: 14px;
+      left: 50%;
+      transform: translateX(-50%);
+    }
+
+    .phone-heart {
+      font-size: 52px;
+      margin-top: 24px;
+      filter: drop-shadow(0 10px 20px rgba(233, 30, 99, 0.4));
+    }
+
+    .phone-title {
+      font-family: "Playfair Display", serif;
+      font-size: 31px;
+      line-height: 1.05;
+      margin: 18px 0 10px;
+    }
+
+    .phone-line {
+      width: 80px;
+      height: 2px;
+      background: var(--gold);
+      margin: 16px auto;
+    }
+
+    .phone-copy {
+      font-size: 13px;
+      opacity: 0.88;
+    }
+
+    .thumbs {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 10px;
+      margin-top: 12px;
+    }
+
+    .thumb {
+      border: 0;
+      border-radius: 16px;
+      height: 82px;
+      cursor: pointer;
+      background: linear-gradient(135deg, #6f625d, #e91e63);
+      color: var(--white);
+      font-size: 24px;
+      transition: 0.2s ease;
+      box-shadow: 0 10px 22px rgba(77, 64, 59, 0.14);
+    }
+
+    .thumb:nth-child(2) {
+      background: linear-gradient(135deg, #4d403b, #f4c542);
+    }
+
+    .thumb:nth-child(3) {
+      background: linear-gradient(135deg, #e91e63, #c2183c);
+    }
+
+    .thumb:nth-child(4) {
+      background: linear-gradient(135deg, #251916, #6f625d);
+    }
+
+    .thumb.active,
+    .thumb:hover {
+      transform: translateY(-3px);
+      outline: 3px solid rgba(233, 30, 99, 0.22);
+    }
+
+    .info-strip {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 14px;
+      margin-top: 22px;
+    }
+
+    .info-box {
+      background: var(--white);
+      border-radius: 18px;
+      padding: 16px;
+      text-align: center;
+      border: 1px solid rgba(111, 98, 93, 0.12);
+      box-shadow: 0 10px 24px rgba(77, 64, 59, 0.08);
+    }
+
+    .info-box strong {
+      display: block;
+      color: var(--brown-dark);
+      font-size: 20px;
+    }
+
+    .info-box small {
+      color: var(--muted);
+      font-weight: 600;
+      font-size: 12px;
+    }
+
+    .title-center {
+      text-align: center;
+      max-width: 820px;
+      margin: 0 auto 38px;
+    }
+
+    .title-center h2 {
+      font-family: "Playfair Display", serif;
+      font-size: clamp(34px, 5vw, 54px);
+      line-height: 1.05;
+      color: var(--brown-dark);
+      margin-bottom: 12px;
+    }
+
+    .title-center p {
+      color: var(--muted);
+      font-size: 16px;
+    }
+
+    .cards-3 {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+    }
+
+    .feature-card {
+      background: rgba(255,255,255,0.78);
+      border: 1px solid rgba(111,98,93,0.12);
+      border-radius: 24px;
+      padding: 24px;
+      box-shadow: 0 14px 32px rgba(77,64,59,0.1);
+      transition: 0.25s ease;
+    }
+
+    .feature-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 18px 42px rgba(77,64,59,0.14);
+    }
+
+    .feature-icon {
+      width: 54px;
+      height: 54px;
+      display: grid;
+      place-items: center;
+      background: var(--rose-soft);
+      color: var(--rose);
+      border-radius: 18px;
+      font-size: 25px;
+      margin-bottom: 14px;
+    }
+
+    .feature-card h3 {
+      color: var(--brown-dark);
+      margin-bottom: 8px;
+      font-size: 20px;
+    }
+
+    .feature-card p {
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .split {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 34px;
+      align-items: center;
+    }
+
+    .romantic-block {
+      background: linear-gradient(135deg, var(--brown-dark), #8f254a);
+      color: var(--white);
+      border-radius: var(--radius);
+      padding: 38px;
+      position: relative;
+      overflow: hidden;
+      box-shadow: var(--shadow);
+    }
+
+    .romantic-block::after {
+      content: "BDAY";
+      position: absolute;
+      right: 20px;
+      bottom: -35px;
+      font-size: 130px;
+      font-weight: 900;
+      opacity: 0.08;
+    }
+
+    .romantic-block h2 {
+      font-family: "Playfair Display", serif;
+      font-size: clamp(32px, 4vw, 50px);
+      line-height: 1.05;
+      margin-bottom: 16px;
+    }
+
+    .romantic-block p {
+      color: rgba(255,255,255,0.82);
+      margin-bottom: 18px;
+    }
+
+    .list {
+      display: grid;
+      gap: 12px;
+      margin-top: 18px;
+    }
+
+    .list-item {
+      color: rgba(255,255,255,0.9);
+      font-weight: 600;
+    }
+
+    .included {
+      background: var(--bg-soft);
+      border-radius: var(--radius);
+      padding: 34px;
+      box-shadow: 0 14px 34px rgba(77,64,59,0.08);
+      border: 1px solid rgba(111,98,93,0.12);
+    }
+
+    .included h3 {
+      color: var(--brown-dark);
+      font-size: 28px;
+      margin-bottom: 18px;
+      font-family: "Playfair Display", serif;
+    }
+
+    .included ul {
+      list-style: none;
+      display: grid;
+      gap: 12px;
+    }
+
+    .included li {
+      color: var(--muted);
+      font-weight: 600;
+    }
+
+    .included li::before {
+      content: "✓ ";
+      color: var(--rose);
+      font-weight: 900;
+    }
+
+    .how {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 16px;
+      counter-reset: step;
+    }
+
+    .step {
+      background: var(--white);
+      border-radius: 24px;
+      padding: 24px;
+      border: 1px solid rgba(111,98,93,0.12);
+      box-shadow: 0 14px 32px rgba(77,64,59,0.09);
+    }
+
+    .step::before {
+      counter-increment: step;
+      content: "0" counter(step);
+      display: inline-grid;
+      place-items: center;
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      background: var(--brown-dark);
+      color: var(--white);
+      font-weight: 800;
+      margin-bottom: 14px;
+    }
+
+    .step h3 {
+      color: var(--brown-dark);
+      margin-bottom: 8px;
+      font-size: 18px;
+    }
+
+    .step p {
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .faq {
+      max-width: 900px;
+      margin: auto;
+      display: grid;
+      gap: 12px;
+    }
+
+    .faq-item {
+      background: var(--white);
+      border-radius: 18px;
+      overflow: hidden;
+      border: 1px solid rgba(111,98,93,0.12);
+      box-shadow: 0 10px 24px rgba(77,64,59,0.08);
+    }
+
+    .faq-question {
+      width: 100%;
+      padding: 20px;
+      background: transparent;
+      border: 0;
+      display: flex;
+      justify-content: space-between;
+      gap: 20px;
+      text-align: left;
+      font-family: inherit;
+      font-weight: 800;
+      color: var(--brown-dark);
+      cursor: pointer;
+      font-size: 16px;
+    }
+
+    .faq-answer {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.3s ease;
+    }
+
+    .faq-answer p {
+      padding: 0 20px 20px;
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .faq-item.open .faq-answer {
+      max-height: 220px;
+    }
+
+    .faq-item.open .faq-question span {
+      transform: rotate(45deg);
+    }
+
+    .final-cta {
+      margin: 40px 20px 90px;
+      background:
+        radial-gradient(circle at top left, rgba(244,197,66,0.22), transparent 30%),
+        linear-gradient(135deg, var(--brown-dark), #8f254a);
+      color: var(--white);
+      border-radius: 34px;
+      padding: 54px 20px;
+      text-align: center;
+      box-shadow: var(--shadow);
+    }
+
+    .final-cta h2 {
+      font-family: "Playfair Display", serif;
+      font-size: clamp(34px, 5vw, 56px);
+      line-height: 1.05;
+      margin-bottom: 14px;
+    }
+
+    .final-cta p {
+      max-width: 680px;
+      margin: 0 auto 26px;
+      color: rgba(255,255,255,0.84);
+    }
+
+    .footer {
+      background: var(--brown-dark);
+      color: rgba(255,255,255,0.78);
+      text-align: center;
+      padding: 28px 20px;
+      font-size: 13px;
+    }
+
+    .whatsapp-float {
+      position: fixed;
+      right: 18px;
+      bottom: 18px;
+      z-index: 999;
+      width: 58px;
+      height: 58px;
+      border-radius: 50%;
+      display: grid;
+      place-items: center;
+      background: #25d366;
+      color: var(--white);
+      font-size: 28px;
+      box-shadow: 0 16px 32px rgba(37,211,102,0.32);
+      transition: 0.25s ease;
+    }
+
+    .whatsapp-float:hover {
+      transform: scale(1.06);
+    }
+
+    .sticky-mobile {
+      display: none;
+    }
+
+    @media (max-width: 980px) {
+      .hero,
+      .split {
+        grid-template-columns: 1fr;
+      }
+
+      .cards-3 {
+        grid-template-columns: 1fr;
+      }
+
+      .how {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .nav-links {
+        display: none;
+      }
+    }
+
+    @media (max-width: 640px) {
+      .section {
+        padding: 48px 14px;
+      }
+
+      .hero h1 {
+        font-size: 43px;
+      }
+
+      .hero-actions {
+        display: grid;
+      }
+
+      .btn {
+        width: 100%;
+        padding: 15px 18px;
+      }
+
+      .product-card {
+        padding: 10px;
+      }
+
+      .main-preview {
+        min-height: 430px;
+      }
+
+      .thumb {
+        height: 62px;
+      }
+
+      .info-strip {
+        grid-template-columns: 1fr;
+      }
+
+      .how {
+        grid-template-columns: 1fr;
+      }
+
+      .romantic-block,
+      .included {
+        padding: 26px;
+      }
+
+      .final-cta {
+        margin-left: 14px;
+        margin-right: 14px;
+        margin-bottom: 110px;
+      }
+
+      .whatsapp-float {
+        display: none;
+      }
+
+      .sticky-mobile {
+        position: fixed;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        z-index: 999;
+        background: rgba(255,248,246,0.92);
+        backdrop-filter: blur(12px);
+        border-top: 1px solid rgba(111,98,93,0.14);
+        padding: 10px 12px;
+        display: block;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="top-bar">
+    🎂 Cumpleaños personalizado · Regalo digital · Pedido directo por WhatsApp
+  </div>
+
+  <header class="header">
+    <nav class="nav">
+      <a href="../index.html" class="brand">
+        <span class="brand-mark">❤</span>
+        <span>CreaLink Digital</span>
+      </a>
+
+      <div class="nav-links">
+        <a href="#incluye">Incluye</a>
+        <a href="#funciona">Cómo funciona</a>
+        <a href="#faq">Preguntas</a>
+        <a href="#pedido">Pedir ahora</a>
+      </div>
+
+      <a class="btn btn-primary js-whatsapp" href="#" data-message="Hola, quiero información sobre el detalle de cumpleaños de CreaLink Digital">
+        WhatsApp
+      </a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="section hero" id="inicio">
+      <div>
+        <div class="badge">Edición especial de cumpleaños</div>
+
+        <h1>Regala con cariño en su <span>cumpleaños</span></h1>
+
+        <p class="hero-text">
+          Una página digital personalizada para celebrar a esa persona especial con fotos, frases, música, recuerdos y una dedicatoria hecha con cariño.
+        </p>
+
+        <div class="quick-points">
+          <div class="quick-point">
+            <span class="check">✓</span>
+            Personalizada con nombre, edad, fotos, canción y mensaje especial.
+          </div>
+          <div class="quick-point">
+            <span class="check">✓</span>
+            Ideal para pareja, amiga, mamá, papá, hermana, hermano o alguien especial.
+          </div>
+          <div class="quick-point">
+            <span class="check">✓</span>
+            Pedido y pago nacional coordinado directamente por WhatsApp.
+          </div>
+        </div>
+
+        <div class="hero-actions">
+          <a class="btn btn-primary js-whatsapp" href="#" data-message="Hola, quiero pedir una página digital para cumpleaños. ¿Me das más información?">
+            Pedir por WhatsApp
+          </a>
+          <a class="btn btn-secondary" href="#incluye">
+            Ver qué incluye
+          </a>
+        </div>
+
+        <div class="trust-mini">
+          <span>🎂 Regalo personalizado</span>
+          <span>📲 Enlace para compartir</span>
+          <span>🎵 Con música especial</span>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <div class="main-preview" id="mainPreview">
+          <div class="phone-mockup">
+            <div class="phone-heart">🎂</div>
+            <div class="phone-title">Feliz Cumpleaños</div>
+            <div class="phone-line"></div>
+            <p class="phone-copy">
+              “Hoy celebramos tu vida, tu alegría y todo lo bonito que eres.”
+            </p>
+          </div>
+        </div>
+
+        <div class="thumbs">
+          <button class="thumb active" data-theme="red" aria-label="Vista cumpleaños 1">🎂</button>
+          <button class="thumb" data-theme="gold" aria-label="Vista cumpleaños 2">✨</button>
+          <button class="thumb" data-theme="rose" aria-label="Vista cumpleaños 3">🎁</button>
+          <button class="thumb" data-theme="dark" aria-label="Vista cumpleaños 4">🌙</button>
+        </div>
+
+        <div class="info-strip">
+          <div class="info-box">
+            <strong>100%</strong>
+            <small>Personalizado</small>
+          </div>
+          <div class="info-box">
+            <strong>24h</strong>
+            <small>Entrega estimada</small>
+          </div>
+          <div class="info-box">
+            <strong>WA</strong>
+            <small>Pedido directo</small>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="incluye">
+      <div class="title-center">
+        <h2>Un cumpleaños más bonito y diferente</h2>
+        <p>
+          Convierte un saludo común en una experiencia digital especial que esa persona pueda abrir desde su celular.
+        </p>
+      </div>
+
+      <div class="cards-3">
+        <article class="feature-card">
+          <div class="feature-icon">📸</div>
+          <h3>Fotos especiales</h3>
+          <p>
+            Agregamos fotos importantes para crear una sorpresa visual, emotiva y muy personal.
+          </p>
+        </article>
+
+        <article class="feature-card">
+          <div class="feature-icon">💌</div>
+          <h3>Dedicatoria con cariño</h3>
+          <p>
+            Incluimos un mensaje especial, frases bonitas o una carta corta para la persona cumpleañera.
+          </p>
+        </article>
+
+        <article class="feature-card">
+          <div class="feature-icon">🎁</div>
+          <h3>Diseño de regalo</h3>
+          <p>
+            Creamos una página decorada con detalles de cumpleaños, colores suaves y estilo moderno.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section split">
+      <div class="romantic-block">
+        <h2>Una sorpresa digital para celebrar su vida</h2>
+        <p>
+          Este detalle está pensado para hacer sentir especial a la persona cumpleañera. Recibe un enlace, lo abre y encuentra una página hecha con fotos, palabras y mucho cariño.
+        </p>
+
+        <div class="list">
+          <div class="list-item">❤ Diseño moderno y emotivo.</div>
+          <div class="list-item">❤ Ideal para familiares, pareja o amistades.</div>
+          <div class="list-item">❤ Enlace listo para enviar por WhatsApp.</div>
+          <div class="list-item">❤ Sin pagos internacionales ni carrito complicado.</div>
+        </div>
+      </div>
+
+      <div class="included">
+        <h3>¿Qué puede incluir?</h3>
+        <ul>
+          <li>Portada con nombre de la persona cumpleañera.</li>
+          <li>Edad o fecha especial.</li>
+          <li>Galería de fotos.</li>
+          <li>Mensaje o carta personalizada.</li>
+          <li>Canción especial o enlace musical.</li>
+          <li>Decoración de cumpleaños con detalles elegantes.</li>
+          <li>Enlace final listo para compartir.</li>
+          <li>Revisión antes de la entrega final.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section" id="funciona">
+      <div class="title-center">
+        <h2>¿Cómo funciona?</h2>
+        <p>
+          Todo se coordina por WhatsApp de forma rápida y sencilla.
+        </p>
+      </div>
+
+      <div class="how">
+        <article class="step">
+          <h3>Nos escribes</h3>
+          <p>Nos dices que quieres una página digital para cumpleaños.</p>
+        </article>
+
+        <article class="step">
+          <h3>Envías contenido</h3>
+          <p>Nos mandas nombre, fotos, edad, canción y mensaje especial.</p>
+        </article>
+
+        <article class="step">
+          <h3>Coordinamos pago</h3>
+          <p>El pago se realiza de forma nacional y se acuerda por WhatsApp.</p>
+        </article>
+
+        <article class="step">
+          <h3>Recibes tu enlace</h3>
+          <p>Te entregamos tu página lista para compartir y sorprender.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="faq">
+      <div class="title-center">
+        <h2>Preguntas frecuentes</h2>
+        <p>
+          Resuelve tus dudas antes de pedir tu detalle de cumpleaños.
+        </p>
+      </div>
+
+      <div class="faq">
+        <div class="faq-item open">
+          <button class="faq-question">
+            ¿Para quién sirve este detalle?
+            <span>+</span>
+          </button>
+          <div class="faq-answer">
+            <p>
+              Sirve para regalar a tu pareja, mamá, papá, amiga, amigo, hermana, hermano o cualquier persona especial.
+            </p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question">
+            ¿Qué debo enviar?
+            <span>+</span>
+          </button>
+          <div class="faq-answer">
+            <p>
+              Debes enviar el nombre de la persona, fotos, edad o fecha, canción y el mensaje que quieras dedicar.
+            </p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question">
+            ¿Cómo se realiza el pago?
+            <span>+</span>
+          </button>
+          <div class="faq-answer">
+            <p>
+              El pago se coordina directamente por WhatsApp mediante métodos nacionales. No se usa carrito ni pago internacional.
+            </p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question">
+            ¿Cómo recibo mi página?
+            <span>+</span>
+          </button>
+          <div class="faq-answer">
+            <p>
+              Recibes un enlace digital listo para enviar por WhatsApp, redes sociales o mensaje privado.
+            </p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question">
+            ¿Puedo pedir cambios?
+            <span>+</span>
+          </button>
+          <div class="faq-answer">
+            <p>
+              Sí. Podemos hacer una revisión antes de la entrega final para corregir nombres, fotos, frases o detalles importantes.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="final-cta" id="pedido">
+      <h2>¿Quieres regalar algo diferente?</h2>
+      <p>
+        Escríbenos y cuéntanos tu idea. Convertimos tus fotos, palabras y buenos deseos en una página digital lista para sorprender en su cumpleaños.
+      </p>
+
+      <a class="btn btn-primary js-whatsapp" href="#" data-message="Hola, quiero crear una página digital para cumpleaños. ¿Me ayudas con la información?">
+        Pedir mi detalle de cumpleaños
+      </a>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <strong>CreaLink Digital © 2026</strong>
+    <br>
+    Páginas románticas, detalles digitales y cursos online.
+  </footer>
+
+  <a class="whatsapp-float js-whatsapp" href="#" data-message="Hola, quiero información sobre el detalle de cumpleaños" aria-label="Escribir por WhatsApp">
+    ☎
+  </a>
+
+  <div class="sticky-mobile">
+    <a class="btn btn-primary js-whatsapp" href="#" data-message="Hola, quiero pedir una página digital para cumpleaños">
+      Pedir por WhatsApp
+    </a>
+  </div>
+
+  <script>
+    const whatsappNumber = "59175767341";
+
+    function buildWhatsAppLink(message) {
+      return `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(message)}`;
+    }
+
+    document.querySelectorAll(".js-whatsapp").forEach((button) => {
+      const message = button.getAttribute("data-message") || "Hola, quiero más información sobre CreaLink Digital";
+      button.href = buildWhatsAppLink(message);
+      button.target = "_blank";
+      button.rel = "noopener noreferrer";
+    });
+
+    const preview = document.getElementById("mainPreview");
+    const thumbs = document.querySelectorAll(".thumb");
+
+    const themes = {
+      red: "linear-gradient(145deg, rgba(77,64,59,0.92), rgba(194,24,60,0.80))",
+      gold: "linear-gradient(145deg, rgba(77,64,59,0.92), rgba(244,197,66,0.72))",
+      rose: "linear-gradient(145deg, rgba(233,30,99,0.86), rgba(111,98,93,0.82))",
+      dark: "linear-gradient(145deg, rgba(37,25,22,0.94), rgba(111,98,93,0.86))"
+    };
+
+    thumbs.forEach((thumb) => {
+      thumb.addEventListener("click", () => {
+        thumbs.forEach((item) => item.classList.remove("active"));
+        thumb.classList.add("active");
+
+        const theme = thumb.dataset.theme;
+        preview.style.background = `${themes[theme]}, url("assets/cumpleanos-1.jpg")`;
+        preview.style.backgroundSize = "cover";
+        preview.style.backgroundPosition = "center";
+      });
+    });
+
+    document.querySelectorAll(".faq-question").forEach((question) => {
+      question.addEventListener("click", () => {
+        const item = question.closest(".faq-item");
+        item.classList.toggle("open");
+      });
+    });
+  </script>
+</body>
+</html>

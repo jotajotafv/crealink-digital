@@ -1,0 +1,1246 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Hilo Rojo | CreaLink Digital</title>
+  <meta name="description" content="Página romántica personalizada Hilo Rojo con fotos, frases, música y detalles especiales. Pedido por WhatsApp en Bolivia." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --bg: #f6eeeb;
+      --bg-soft: #fff8f6;
+      --brown: #6f625d;
+      --brown-dark: #4d403b;
+      --rose: #e91e63;
+      --rose-soft: #ffe3ec;
+      --red: #c2183c;
+      --gold: #f4c542;
+      --white: #ffffff;
+      --text: #261f1d;
+      --muted: #766966;
+      --shadow: 0 18px 45px rgba(77, 64, 59, 0.18);
+      --radius: 26px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: "Montserrat", sans-serif;
+      background:
+        radial-gradient(circle at top left, rgba(233, 30, 99, 0.16), transparent 32%),
+        radial-gradient(circle at top right, rgba(244, 197, 66, 0.18), transparent 28%),
+        var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    img {
+      width: 100%;
+      display: block;
+    }
+
+    .top-bar {
+      background: var(--brown-dark);
+      color: var(--white);
+      text-align: center;
+      padding: 10px 16px;
+      font-size: 13px;
+      font-weight: 600;
+      letter-spacing: 0.2px;
+    }
+
+    .header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(246, 238, 235, 0.85);
+      backdrop-filter: blur(16px);
+      border-bottom: 1px solid rgba(111, 98, 93, 0.14);
+    }
+
+    .nav {
+      max-width: 1180px;
+      margin: auto;
+      padding: 16px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 18px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 800;
+      color: var(--brown-dark);
+    }
+
+    .brand-mark {
+      width: 38px;
+      height: 38px;
+      border-radius: 50%;
+      display: grid;
+      place-items: center;
+      color: var(--white);
+      background: linear-gradient(135deg, var(--rose), var(--brown-dark));
+      box-shadow: 0 10px 24px rgba(233, 30, 99, 0.22);
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 22px;
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--brown-dark);
+    }
+
+    .nav-links a:hover {
+      color: var(--rose);
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 9px;
+      border: 0;
+      border-radius: 999px;
+      padding: 14px 22px;
+      font-weight: 800;
+      font-size: 15px;
+      cursor: pointer;
+      transition: 0.25s ease;
+      font-family: inherit;
+      text-align: center;
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, var(--rose), var(--red));
+      color: var(--white);
+      box-shadow: 0 16px 32px rgba(233, 30, 99, 0.28);
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 20px 40px rgba(233, 30, 99, 0.36);
+    }
+
+    .btn-secondary {
+      background: var(--white);
+      color: var(--brown-dark);
+      border: 1px solid rgba(111, 98, 93, 0.18);
+    }
+
+    .btn-secondary:hover {
+      transform: translateY(-2px);
+      border-color: rgba(233, 30, 99, 0.45);
+      color: var(--rose);
+    }
+
+    .section {
+      max-width: 1180px;
+      margin: auto;
+      padding: 70px 20px;
+    }
+
+    .hero {
+      display: grid;
+      grid-template-columns: 1.03fr 0.97fr;
+      gap: 42px;
+      align-items: center;
+      padding-top: 54px;
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(255, 255, 255, 0.75);
+      border: 1px solid rgba(111, 98, 93, 0.16);
+      color: var(--brown-dark);
+      padding: 8px 13px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      margin-bottom: 18px;
+      box-shadow: 0 10px 28px rgba(77, 64, 59, 0.08);
+    }
+
+    .hero h1 {
+      font-family: "Playfair Display", serif;
+      font-size: clamp(42px, 6vw, 76px);
+      line-height: 0.95;
+      color: var(--brown-dark);
+      margin-bottom: 18px;
+      letter-spacing: -1.6px;
+    }
+
+    .hero h1 span {
+      color: var(--rose);
+    }
+
+    .hero-text {
+      color: var(--muted);
+      font-size: 17px;
+      max-width: 620px;
+      margin-bottom: 22px;
+    }
+
+    .quick-points {
+      display: grid;
+      gap: 10px;
+      margin: 24px 0;
+    }
+
+    .quick-point {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 700;
+      color: var(--brown-dark);
+    }
+
+    .check {
+      width: 24px;
+      height: 24px;
+      display: grid;
+      place-items: center;
+      background: var(--rose-soft);
+      color: var(--rose);
+      border-radius: 50%;
+      font-size: 13px;
+      flex: 0 0 auto;
+    }
+
+    .hero-actions {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-top: 28px;
+    }
+
+    .trust-mini {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 22px;
+      color: var(--muted);
+      font-size: 13px;
+      font-weight: 700;
+    }
+
+    .trust-mini span {
+      background: rgba(255, 255, 255, 0.7);
+      padding: 8px 12px;
+      border-radius: 999px;
+      border: 1px solid rgba(111, 98, 93, 0.12);
+    }
+
+    .product-card {
+      background: rgba(255, 255, 255, 0.74);
+      border: 1px solid rgba(111, 98, 93, 0.12);
+      border-radius: var(--radius);
+      padding: 16px;
+      box-shadow: var(--shadow);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .product-card::before {
+      content: "";
+      position: absolute;
+      inset: -80px -80px auto auto;
+      width: 190px;
+      height: 190px;
+      background: rgba(233, 30, 99, 0.12);
+      border-radius: 50%;
+    }
+
+    .main-preview {
+      position: relative;
+      min-height: 520px;
+      border-radius: 22px;
+      background:
+        linear-gradient(145deg, rgba(77, 64, 59, 0.92), rgba(111, 98, 93, 0.78)),
+        url("assets/hilo-rojo-1.jpg");
+      background-size: cover;
+      background-position: center;
+      overflow: hidden;
+      display: grid;
+      place-items: center;
+      color: var(--white);
+    }
+
+    /* Cambia las imágenes en JS o reemplaza assets/hilo-rojo-1.jpg por tu foto real */
+    .phone-mockup {
+      width: min(270px, 78%);
+      min-height: 445px;
+      border-radius: 38px;
+      background:
+        linear-gradient(180deg, rgba(255, 255, 255, 0.18), rgba(255, 255, 255, 0.06)),
+        linear-gradient(135deg, #251916, #7e2539);
+      border: 10px solid rgba(255, 255, 255, 0.74);
+      box-shadow: 0 25px 60px rgba(0, 0, 0, 0.28);
+      padding: 28px 18px;
+      text-align: center;
+      position: relative;
+    }
+
+    .phone-mockup::before {
+      content: "";
+      width: 80px;
+      height: 6px;
+      background: rgba(255, 255, 255, 0.55);
+      border-radius: 999px;
+      position: absolute;
+      top: 14px;
+      left: 50%;
+      transform: translateX(-50%);
+    }
+
+    .phone-heart {
+      font-size: 54px;
+      margin-top: 24px;
+      filter: drop-shadow(0 10px 20px rgba(233, 30, 99, 0.4));
+    }
+
+    .phone-title {
+      font-family: "Playfair Display", serif;
+      font-size: 32px;
+      line-height: 1.05;
+      margin: 18px 0 10px;
+    }
+
+    .phone-line {
+      width: 80px;
+      height: 2px;
+      background: var(--gold);
+      margin: 16px auto;
+    }
+
+    .phone-copy {
+      font-size: 13px;
+      opacity: 0.88;
+    }
+
+    .thumbs {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 10px;
+      margin-top: 12px;
+    }
+
+    .thumb {
+      border: 0;
+      border-radius: 16px;
+      height: 82px;
+      cursor: pointer;
+      background: linear-gradient(135deg, #6f625d, #e91e63);
+      color: var(--white);
+      font-size: 24px;
+      transition: 0.2s ease;
+      box-shadow: 0 10px 22px rgba(77, 64, 59, 0.14);
+    }
+
+    .thumb:nth-child(2) {
+      background: linear-gradient(135deg, #4d403b, #f4c542);
+    }
+
+    .thumb:nth-child(3) {
+      background: linear-gradient(135deg, #e91e63, #c2183c);
+    }
+
+    .thumb:nth-child(4) {
+      background: linear-gradient(135deg, #251916, #6f625d);
+    }
+
+    .thumb.active,
+    .thumb:hover {
+      transform: translateY(-3px);
+      outline: 3px solid rgba(233, 30, 99, 0.22);
+    }
+
+    .info-strip {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 14px;
+      margin-top: 22px;
+    }
+
+    .info-box {
+      background: var(--white);
+      border-radius: 18px;
+      padding: 16px;
+      text-align: center;
+      border: 1px solid rgba(111, 98, 93, 0.12);
+      box-shadow: 0 10px 24px rgba(77, 64, 59, 0.08);
+    }
+
+    .info-box strong {
+      display: block;
+      color: var(--brown-dark);
+      font-size: 20px;
+    }
+
+    .info-box small {
+      color: var(--muted);
+      font-weight: 600;
+      font-size: 12px;
+    }
+
+    .title-center {
+      text-align: center;
+      max-width: 820px;
+      margin: 0 auto 38px;
+    }
+
+    .title-center h2 {
+      font-family: "Playfair Display", serif;
+      font-size: clamp(34px, 5vw, 54px);
+      line-height: 1.05;
+      color: var(--brown-dark);
+      margin-bottom: 12px;
+    }
+
+    .title-center p {
+      color: var(--muted);
+      font-size: 16px;
+    }
+
+    .cards-3 {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+    }
+
+    .feature-card {
+      background: rgba(255, 255, 255, 0.78);
+      border: 1px solid rgba(111, 98, 93, 0.12);
+      border-radius: 24px;
+      padding: 24px;
+      box-shadow: 0 14px 32px rgba(77, 64, 59, 0.1);
+      transition: 0.25s ease;
+    }
+
+    .feature-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 18px 42px rgba(77, 64, 59, 0.14);
+    }
+
+    .feature-icon {
+      width: 54px;
+      height: 54px;
+      display: grid;
+      place-items: center;
+      background: var(--rose-soft);
+      color: var(--rose);
+      border-radius: 18px;
+      font-size: 25px;
+      margin-bottom: 14px;
+    }
+
+    .feature-card h3 {
+      color: var(--brown-dark);
+      margin-bottom: 8px;
+      font-size: 20px;
+    }
+
+    .feature-card p {
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .split {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 34px;
+      align-items: center;
+    }
+
+    .romantic-block {
+      background: linear-gradient(135deg, var(--brown-dark), #7a2c42);
+      color: var(--white);
+      border-radius: var(--radius);
+      padding: 38px;
+      position: relative;
+      overflow: hidden;
+      box-shadow: var(--shadow);
+    }
+
+    .romantic-block::after {
+      content: "❤";
+      position: absolute;
+      right: 28px;
+      bottom: -20px;
+      font-size: 160px;
+      opacity: 0.08;
+    }
+
+    .romantic-block h2 {
+      font-family: "Playfair Display", serif;
+      font-size: clamp(32px, 4vw, 50px);
+      line-height: 1.05;
+      margin-bottom: 16px;
+    }
+
+    .romantic-block p {
+      color: rgba(255, 255, 255, 0.82);
+      margin-bottom: 18px;
+    }
+
+    .list {
+      display: grid;
+      gap: 12px;
+      margin-top: 18px;
+    }
+
+    .list-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      color: rgba(255, 255, 255, 0.9);
+      font-weight: 600;
+    }
+
+    .how {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 16px;
+      counter-reset: step;
+    }
+
+    .step {
+      background: var(--white);
+      border-radius: 24px;
+      padding: 24px;
+      border: 1px solid rgba(111, 98, 93, 0.12);
+      position: relative;
+      box-shadow: 0 14px 32px rgba(77, 64, 59, 0.09);
+    }
+
+    .step::before {
+      counter-increment: step;
+      content: "0" counter(step);
+      display: inline-grid;
+      place-items: center;
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      background: var(--brown-dark);
+      color: var(--white);
+      font-weight: 800;
+      margin-bottom: 14px;
+    }
+
+    .step h3 {
+      color: var(--brown-dark);
+      margin-bottom: 8px;
+      font-size: 18px;
+    }
+
+    .step p {
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .included {
+      background: var(--bg-soft);
+      border-radius: var(--radius);
+      padding: 34px;
+      box-shadow: 0 14px 34px rgba(77, 64, 59, 0.08);
+      border: 1px solid rgba(111, 98, 93, 0.12);
+    }
+
+    .included h3 {
+      color: var(--brown-dark);
+      font-size: 28px;
+      margin-bottom: 18px;
+      font-family: "Playfair Display", serif;
+    }
+
+    .included ul {
+      list-style: none;
+      display: grid;
+      gap: 12px;
+    }
+
+    .included li {
+      display: flex;
+      gap: 10px;
+      align-items: flex-start;
+      color: var(--muted);
+      font-weight: 600;
+    }
+
+    .included li::before {
+      content: "✓";
+      color: var(--rose);
+      font-weight: 900;
+    }
+
+    .testimonials {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+    }
+
+    .testimonial {
+      background: var(--white);
+      border-radius: 24px;
+      padding: 24px;
+      box-shadow: 0 14px 32px rgba(77, 64, 59, 0.09);
+      border: 1px solid rgba(111, 98, 93, 0.12);
+    }
+
+    .stars {
+      color: var(--gold);
+      letter-spacing: 2px;
+      margin-bottom: 10px;
+    }
+
+    .testimonial p {
+      color: var(--muted);
+      font-size: 14px;
+      margin-bottom: 12px;
+    }
+
+    .testimonial strong {
+      color: var(--brown-dark);
+    }
+
+    .faq {
+      max-width: 900px;
+      margin: auto;
+      display: grid;
+      gap: 12px;
+    }
+
+    .faq-item {
+      background: var(--white);
+      border-radius: 18px;
+      overflow: hidden;
+      border: 1px solid rgba(111, 98, 93, 0.12);
+      box-shadow: 0 10px 24px rgba(77, 64, 59, 0.08);
+    }
+
+    .faq-question {
+      width: 100%;
+      padding: 20px;
+      background: transparent;
+      border: 0;
+      display: flex;
+      justify-content: space-between;
+      gap: 20px;
+      text-align: left;
+      font-family: inherit;
+      font-weight: 800;
+      color: var(--brown-dark);
+      cursor: pointer;
+      font-size: 16px;
+    }
+
+    .faq-answer {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.3s ease;
+    }
+
+    .faq-answer p {
+      padding: 0 20px 20px;
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .faq-item.open .faq-answer {
+      max-height: 220px;
+    }
+
+    .faq-item.open .faq-question span {
+      transform: rotate(45deg);
+    }
+
+    .final-cta {
+      margin: 40px 20px 90px;
+      background:
+        radial-gradient(circle at top left, rgba(244, 197, 66, 0.22), transparent 30%),
+        linear-gradient(135deg, var(--brown-dark), #8f254a);
+      color: var(--white);
+      border-radius: 34px;
+      padding: 54px 20px;
+      text-align: center;
+      box-shadow: var(--shadow);
+    }
+
+    .final-cta h2 {
+      font-family: "Playfair Display", serif;
+      font-size: clamp(34px, 5vw, 56px);
+      line-height: 1.05;
+      margin-bottom: 14px;
+    }
+
+    .final-cta p {
+      max-width: 680px;
+      margin: 0 auto 26px;
+      color: rgba(255, 255, 255, 0.84);
+    }
+
+    .footer {
+      background: var(--brown-dark);
+      color: rgba(255, 255, 255, 0.78);
+      text-align: center;
+      padding: 28px 20px;
+      font-size: 13px;
+    }
+
+    .whatsapp-float {
+      position: fixed;
+      right: 18px;
+      bottom: 18px;
+      z-index: 999;
+      width: 58px;
+      height: 58px;
+      border-radius: 50%;
+      display: grid;
+      place-items: center;
+      background: #25d366;
+      color: var(--white);
+      font-size: 28px;
+      box-shadow: 0 16px 32px rgba(37, 211, 102, 0.32);
+      transition: 0.25s ease;
+    }
+
+    .whatsapp-float:hover {
+      transform: scale(1.06);
+    }
+
+    .sticky-mobile {
+      display: none;
+    }
+
+    @media (max-width: 980px) {
+      .hero,
+      .split {
+        grid-template-columns: 1fr;
+      }
+
+      .hero {
+        padding-top: 34px;
+      }
+
+      .main-preview {
+        min-height: 480px;
+      }
+
+      .cards-3,
+      .testimonials {
+        grid-template-columns: 1fr;
+      }
+
+      .how {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .nav-links {
+        display: none;
+      }
+    }
+
+    @media (max-width: 640px) {
+      .top-bar {
+        font-size: 12px;
+      }
+
+      .nav {
+        padding: 12px 14px;
+      }
+
+      .brand {
+        font-size: 14px;
+      }
+
+      .section {
+        padding: 48px 14px;
+      }
+
+      .hero h1 {
+        font-size: 43px;
+      }
+
+      .hero-actions {
+        display: grid;
+      }
+
+      .btn {
+        width: 100%;
+        padding: 15px 18px;
+      }
+
+      .product-card {
+        padding: 10px;
+      }
+
+      .main-preview {
+        min-height: 430px;
+      }
+
+      .thumbs {
+        grid-template-columns: repeat(4, 1fr);
+      }
+
+      .thumb {
+        height: 62px;
+      }
+
+      .info-strip {
+        grid-template-columns: 1fr;
+      }
+
+      .how {
+        grid-template-columns: 1fr;
+      }
+
+      .romantic-block,
+      .included {
+        padding: 26px;
+      }
+
+      .final-cta {
+        margin-left: 14px;
+        margin-right: 14px;
+        margin-bottom: 110px;
+      }
+
+      .whatsapp-float {
+        display: none;
+      }
+
+      .sticky-mobile {
+        position: fixed;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        z-index: 999;
+        background: rgba(255, 248, 246, 0.92);
+        backdrop-filter: blur(12px);
+        border-top: 1px solid rgba(111, 98, 93, 0.14);
+        padding: 10px 12px;
+        display: block;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <!-- Cambia el número de WhatsApp en las variables del script al final -->
+  <div class="top-bar">
+    💌 Detalle digital personalizado · Entrega por WhatsApp · Pago nacional
+  </div>
+
+  <header class="header">
+    <nav class="nav">
+      <a href="../index.html" class="brand">
+        <span class="brand-mark">❤</span>
+        <span>CreaLink Digital</span>
+      </a>
+
+      <div class="nav-links">
+        <a href="#incluye">Incluye</a>
+        <a href="#funciona">Cómo funciona</a>
+        <a href="#faq">Preguntas</a>
+        <a href="#pedido">Pedir ahora</a>
+      </div>
+
+      <a class="btn btn-primary js-whatsapp" href="#" data-message="Hola, quiero información sobre el detalle Hilo Rojo de CreaLink Digital">
+        WhatsApp
+      </a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="section hero" id="inicio">
+      <div>
+        <div class="badge">Edición romántica personalizada</div>
+
+        <h1>Hilo Rojo para decir <span>lo que sientes</span></h1>
+
+        <p class="hero-text">
+          Una página romántica personalizada con fotos, frases, música y detalles especiales para sorprender a esa persona que sientes conectada a tu vida.
+        </p>
+
+        <div class="quick-points">
+          <div class="quick-point">
+            <span class="check">✓</span>
+            Personalización con nombres, fecha, fotos y dedicatoria.
+          </div>
+          <div class="quick-point">
+            <span class="check">✓</span>
+            Entrega digital lista para compartir por WhatsApp.
+          </div>
+          <div class="quick-point">
+            <span class="check">✓</span>
+            Pedido y pago coordinado directamente en Bolivia.
+          </div>
+        </div>
+
+        <div class="hero-actions">
+          <a class="btn btn-primary js-whatsapp" href="#" data-message="Hola, quiero pedir el detalle Hilo Rojo. ¿Me das más información?">
+            Pedir por WhatsApp
+          </a>
+          <a class="btn btn-secondary" href="#incluye">
+            Ver qué incluye
+          </a>
+        </div>
+
+        <div class="trust-mini">
+          <span>⭐ Atención personalizada</span>
+          <span>⚡ Entrega digital</span>
+          <span>🎁 Regalo creativo</span>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <div class="main-preview" id="mainPreview">
+          <div class="phone-mockup">
+            <div class="phone-heart">❤️</div>
+            <div class="phone-title">Nuestro Hilo Rojo</div>
+            <div class="phone-line"></div>
+            <p class="phone-copy">
+              “Hay historias que parecen escritas por el destino.”
+            </p>
+          </div>
+        </div>
+
+        <div class="thumbs">
+          <button class="thumb active" data-theme="red" aria-label="Vista romántica 1">❤️</button>
+          <button class="thumb" data-theme="gold" aria-label="Vista romántica 2">✨</button>
+          <button class="thumb" data-theme="rose" aria-label="Vista romántica 3">💌</button>
+          <button class="thumb" data-theme="dark" aria-label="Vista romántica 4">🌙</button>
+        </div>
+
+        <div class="info-strip">
+          <div class="info-box">
+            <strong>100%</strong>
+            <small>Digital</small>
+          </div>
+          <div class="info-box">
+            <strong>24h</strong>
+            <small>Entrega estimada</small>
+          </div>
+          <div class="info-box">
+            <strong>WA</strong>
+            <small>Pedido directo</small>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="incluye">
+      <div class="title-center">
+        <h2>Un detalle simple, bonito y con emoción</h2>
+        <p>
+          Ideal para aniversarios, cumpleaños, cumplemes, reconciliaciones o para regalar porque sí.
+        </p>
+      </div>
+
+      <div class="cards-3">
+        <article class="feature-card">
+          <div class="feature-icon">📸</div>
+          <h3>Tus fotos</h3>
+          <p>
+            Creamos una experiencia visual con las fotos más importantes de su historia.
+          </p>
+        </article>
+
+        <article class="feature-card">
+          <div class="feature-icon">🎵</div>
+          <h3>Su canción</h3>
+          <p>
+            Puedes elegir una canción especial para acompañar el detalle digital.
+          </p>
+        </article>
+
+        <article class="feature-card">
+          <div class="feature-icon">💌</div>
+          <h3>Tu mensaje</h3>
+          <p>
+            Agregamos una dedicatoria especial para que el regalo se sienta más personal.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section split">
+      <div class="romantic-block">
+        <h2>No es solo una página, es un recuerdo digital</h2>
+        <p>
+          El detalle Hilo Rojo está pensado para emocionar desde el primer clic. La persona recibe un enlace, lo abre y descubre una sorpresa creada especialmente para ella.
+        </p>
+
+        <div class="list">
+          <div class="list-item">❤ Diseño romántico y moderno.</div>
+          <div class="list-item">❤ Ideal para compartir por WhatsApp.</div>
+          <div class="list-item">❤ Personalizado con su historia.</div>
+          <div class="list-item">❤ Sin pagos internacionales ni carrito complicado.</div>
+        </div>
+      </div>
+
+      <div class="included">
+        <h3>¿Qué puede incluir?</h3>
+        <ul>
+          <li>Portada romántica con nombres.</li>
+          <li>Fecha especial o frase principal.</li>
+          <li>Galería de fotos.</li>
+          <li>Mensaje o carta personalizada.</li>
+          <li>Canción especial o enlace musical.</li>
+          <li>Animaciones suaves y detalles decorativos.</li>
+          <li>Enlace final listo para enviar.</li>
+          <li>Revisión antes de la entrega final.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section" id="funciona">
+      <div class="title-center">
+        <h2>¿Cómo funciona?</h2>
+        <p>
+          Todo el proceso se coordina de manera sencilla por WhatsApp.
+        </p>
+      </div>
+
+      <div class="how">
+        <article class="step">
+          <h3>Escríbenos</h3>
+          <p>Nos dices que quieres el detalle Hilo Rojo y te explicamos las opciones.</p>
+        </article>
+
+        <article class="step">
+          <h3>Envías tus datos</h3>
+          <p>Nos mandas nombres, fecha, fotos, canción y mensaje especial.</p>
+        </article>
+
+        <article class="step">
+          <h3>Coordinamos el pago</h3>
+          <p>El pago se realiza de forma nacional, coordinado directamente por WhatsApp.</p>
+        </article>
+
+        <article class="step">
+          <h3>Recibes tu enlace</h3>
+          <p>Te enviamos tu página romántica lista para compartir y sorprender.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="title-center">
+        <h2>Lo que busca este detalle</h2>
+        <p>
+          Que esa persona sienta que pensaste en algo único, no en un regalo común.
+        </p>
+      </div>
+
+      <div class="testimonials">
+        <article class="testimonial">
+          <div class="stars">★★★★★</div>
+          <p>
+            “Tenía muchas fotos guardadas y quería hacer algo diferente. Esta idea quedó muy bonita y especial.”
+          </p>
+          <strong>Cliente feliz</strong>
+        </article>
+
+        <article class="testimonial">
+          <div class="stars">★★★★★</div>
+          <p>
+            “Me gustó porque no fue un regalo material, fue algo más emocional y personalizado.”
+          </p>
+          <strong>Detalle romántico</strong>
+        </article>
+
+        <article class="testimonial">
+          <div class="stars">★★★★★</div>
+          <p>
+            “La persona solo abre el enlace y empieza la sorpresa. Es práctico y se puede enviar por WhatsApp.”
+          </p>
+          <strong>Experiencia digital</strong>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="faq">
+      <div class="title-center">
+        <h2>Preguntas frecuentes</h2>
+        <p>
+          Resuelve tus dudas antes de pedir tu detalle.
+        </p>
+      </div>
+
+      <div class="faq">
+        <div class="faq-item open">
+          <button class="faq-question">
+            ¿Cómo hago mi pedido?
+            <span>+</span>
+          </button>
+          <div class="faq-answer">
+            <p>
+              Solo debes escribir por WhatsApp, indicar que quieres el detalle Hilo Rojo y te guiaremos paso a paso.
+            </p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question">
+            ¿Qué debo enviar para personalizarlo?
+            <span>+</span>
+          </button>
+          <div class="faq-answer">
+            <p>
+              Normalmente pedimos nombres, fecha especial, fotos, canción y una dedicatoria. También puedes decirnos el estilo que quieres.
+            </p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question">
+            ¿El pago es internacional?
+            <span>+</span>
+          </button>
+          <div class="faq-answer">
+            <p>
+              No. En CreaLink Digital el pago se coordina de forma nacional por WhatsApp. No usamos carrito internacional ni pasarela extranjera.
+            </p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question">
+            ¿Cómo recibo mi página?
+            <span>+</span>
+          </button>
+          <div class="faq-answer">
+            <p>
+              Recibes un enlace digital listo para compartir por WhatsApp, redes sociales o mensaje privado.
+            </p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question">
+            ¿Puedo pedir cambios?
+            <span>+</span>
+          </button>
+          <div class="faq-answer">
+            <p>
+              Sí. Podemos hacer una revisión antes de la entrega final para cuidar nombres, frases, fotos y detalles importantes.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="final-cta" id="pedido">
+      <h2>¿Quieres crear tu Hilo Rojo?</h2>
+      <p>
+        Escríbenos y cuéntanos tu idea. Te ayudamos a convertir tus fotos, tus palabras y tu historia en una sorpresa digital bonita y fácil de compartir.
+      </p>
+
+      <a class="btn btn-primary js-whatsapp" href="#" data-message="Hola, quiero crear mi página Hilo Rojo. ¿Me ayudas con la información?">
+        Pedir mi Hilo Rojo por WhatsApp
+      </a>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <strong>CreaLink Digital © 2026</strong>
+    <br>
+    Páginas románticas, detalles digitales y cursos online.
+  </footer>
+
+  <a class="whatsapp-float js-whatsapp" href="#" data-message="Hola, quiero información sobre el detalle Hilo Rojo" aria-label="Escribir por WhatsApp">
+    ☎
+  </a>
+
+  <div class="sticky-mobile">
+    <a class="btn btn-primary js-whatsapp" href="#" data-message="Hola, quiero pedir el detalle Hilo Rojo">
+      Pedir por WhatsApp
+    </a>
+  </div>
+
+  <script>
+    /* ==============================
+       CONFIGURACIÓN PRINCIPAL
+       Cambia aquí tu número de WhatsApp
+       Formato Bolivia: 591 + número
+    ============================== */
+    const whatsappNumber = "59175767341";
+
+    function buildWhatsAppLink(message) {
+      return `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(message)}`;
+    }
+
+    document.querySelectorAll(".js-whatsapp").forEach((button) => {
+      const message = button.getAttribute("data-message") || "Hola, quiero más información sobre CreaLink Digital";
+      button.href = buildWhatsAppLink(message);
+      button.target = "_blank";
+      button.rel = "noopener noreferrer";
+    });
+
+    /* ==============================
+       GALERÍA SIMPLE DEL PRODUCTO
+       Puedes cambiar fondos por imágenes reales.
+    ============================== */
+    const preview = document.getElementById("mainPreview");
+    const thumbs = document.querySelectorAll(".thumb");
+
+    const themes = {
+      red: "linear-gradient(145deg, rgba(77, 64, 59, 0.92), rgba(194, 24, 60, 0.80))",
+      gold: "linear-gradient(145deg, rgba(77, 64, 59, 0.92), rgba(244, 197, 66, 0.72))",
+      rose: "linear-gradient(145deg, rgba(233, 30, 99, 0.86), rgba(111, 98, 93, 0.82))",
+      dark: "linear-gradient(145deg, rgba(37, 25, 22, 0.94), rgba(111, 98, 93, 0.86))"
+    };
+
+    thumbs.forEach((thumb) => {
+      thumb.addEventListener("click", () => {
+        thumbs.forEach((item) => item.classList.remove("active"));
+        thumb.classList.add("active");
+
+        const theme = thumb.dataset.theme;
+        preview.style.background = `${themes[theme]}, url("assets/hilo-rojo-1.jpg")`;
+        preview.style.backgroundSize = "cover";
+        preview.style.backgroundPosition = "center";
+      });
+    });
+
+    /* ==============================
+       ACORDEÓN DE PREGUNTAS FRECUENTES
+    ============================== */
+    document.querySelectorAll(".faq-question").forEach((question) => {
+      question.addEventListener("click", () => {
+        const item = question.closest(".faq-item");
+        item.classList.toggle("open");
+      });
+    });
+  </script>
+</body>
+</html>
